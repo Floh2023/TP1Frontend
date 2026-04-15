@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sector 7G | Portada</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="home">
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">P</span>
+          <span class="brand-copy">
+            <strong>Sector 7G</strong>
+            <small>Proyecto grupal frontend</small>
+          </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          Menú
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Principal">
+          <a class="is-active" href="index.html">Inicio</a>
+          <a href="integrante1.html">Florencia</a>
+          <a href="integrante2.html">Sebastian</a>
+          <a href="integrante3.html">Guillermo</a>
+          <a href="bitacora.html">Bitácora</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Portada del equipo</p>
+            <h1>Diseñamos una web clara, moderna y pensada para crecer.</h1>
+            <p class="hero-text" id="team-message">
+              Somos un equipo que combina diseño visual, estructura clara y una interfaz adaptable
+              para presentar perfiles personales con una navegación simple y moderna.
+            </p>
+
+            <div class="hero-actions">
+              <button class="primary-button" type="button" id="cycle-focus">
+                Cambiar enfoque
+              </button>
+              <a class="secondary-button" href="bitacora.html">Ver bitácora</a>
+            </div>
+          </div>
+
+          <aside class="hero-card" id="focus-card" aria-live="polite">
+            <span class="card-label">Enfoque actual</span>
+            <h2 id="focus-title">Diseño adaptable</h2>
+            <p id="focus-description">
+              La interfaz prioriza lectura rápida, jerarquía visual y navegación simple.
+            </p>
+          </aside>
+        </section>
+
+        <section class="plant-showcase">
+          <div class="plant-copy">
+            <p class="eyebrow">Referencia visual</p>
+            <h2>Planta nuclear de Springfield</h2>
+            <p>
+              Sumamos una ilustración integrada a la portada para reforzar la identidad del grupo
+              Sector 7G con una referencia directa al universo de Los Simpson.
+            </p>
+          </div>
+
+          <figure class="plant-figure">
+            <img
+              class="plant-image"
+              src="img/Elektrownia_Jądrowa_w_Springfield_0.png"
+              alt="Ilustración de la planta nuclear de Los Simpson"
+            />
+          </figure>
+        </section>
+
+        <section class="team-section">
+          <div class="section-heading">
+            <p class="eyebrow">Equipo</p>
+            <h2>Integrantes</h2>
+            <p>
+              Cada perfil presenta información personal, gustos y una interacción propia con
+              JavaScript.
+            </p>
+          </div>
+
+          <div class="member-grid">
+            <article class="member-card">
+              <img class="member-avatar" src="img/integrante1.png" alt="Placeholder ilustrado de Florencia Marcazzo" />
+              <div>
+                <h3>Florencia Marcazzo</h3>
+                <p>Diseño visual, organización de contenido y consistencia de interfaz.</p>
+              </div>
+              <a class="text-link" href="integrante1.html">Ir a su página</a>
+            </article>
+
+            <article class="member-card">
+              <img class="member-avatar" src="img/integrante2.png" alt="Placeholder ilustrado de Sebastian Sosa" />
+              <div>
+                <h3>Sebastian Sosa</h3>
+                <p>Maquetado responsive, integración de estilos y comportamiento UI.</p>
+              </div>
+              <a class="text-link" href="integrante2.html">Ir a su página</a>
+            </article>
+
+            <article class="member-card">
+              <img class="member-avatar" src="img/integrante3.png" alt="Placeholder ilustrado de Guillermo Aybar" />
+              <div>
+                <h3>Guillermo Aybar</h3>
+                <p>Interacciones en JavaScript, estructura semántica y revisión general.</p>
+              </div>
+              <a class="text-link" href="integrante3.html">Ir a su página</a>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

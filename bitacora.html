@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sector 7G | Bitácora</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="log">
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">P</span>
+          <span class="brand-copy">
+            <strong>Sector 7G</strong>
+            <small>Proyecto grupal frontend</small>
+          </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          Menú
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Principal">
+          <a href="index.html">Inicio</a>
+          <a href="integrante1.html">Florencia</a>
+          <a href="integrante2.html">Sebastian</a>
+          <a href="integrante3.html">Guillermo</a>
+          <a class="is-active" href="bitacora.html">Bitácora</a>
+        </nav>
+      </header>
+
+      <main class="log-layout">
+        <section class="section-heading">
+          <p class="eyebrow">Seguimiento del proyecto</p>
+          <h1>Bitácora de trabajo</h1>
+          <p>
+            Registro breve de las decisiones tomadas durante la construcción del sitio web grupal.
+          </p>
+        </section>
+
+        <section class="log-grid">
+          <article class="log-card">
+            <h2>Decisiones de diseño</h2>
+            <ul class="detail-list">
+              <li>Se eligió una estética editorial con tarjetas translúcidas y una paleta basada en azules.</li>
+              <li>La tipografía combina un título con presencia y un cuerpo legible para lectura rápida.</li>
+              <li>La navegación superior se mantuvo constante en todas las páginas para evitar fricción.</li>
+            </ul>
+          </article>
+
+          <article class="log-card">
+            <h2>Problemas y soluciones</h2>
+            <ul class="detail-list">
+              <li>Se resolvió la adaptación móvil con un botón de menú para pantallas pequeñas.</li>
+              <li>Las secciones extensas se organizaron en tarjetas para mejorar el escaneo visual.</li>
+              <li>Las interacciones JS se unificaron en un solo archivo para simplificar mantenimiento.</li>
+            </ul>
+          </article>
+
+          <article class="log-card">
+            <h2>Cambios realizados</h2>
+            <ul class="detail-list">
+              <li>Se incorporó una portada con mensaje dinámico y acceso directo a cada integrante.</li>
+              <li>Se añadieron tres perfiles individuales con listas de gustos, habilidades y botón interactivo.</li>
+              <li>Se documentó el proyecto en README con estructura, estilos y uso de IA.</li>
+            </ul>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

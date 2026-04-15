@@ -1,0 +1,15 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="48" fill="#F2F8FF"/>
+  <circle cx="320" cy="220" r="136" fill="#D5E8FF"/>
+  <path d="M160 534C160 441.216 235.216 366 328 366H336C428.784 366 504 441.216 504 534V560H160V534Z" fill="#1958AD"/>
+  <path d="M208 247C208 161.605 257.605 120 320 120C382.395 120 432 161.605 432 247V279C432 357.856 383.752 410 320 410C256.248 410 208 357.856 208 279V247Z" fill="#EBC09F"/>
+  <path d="M203 245C203 159.948 258.948 108 328 108C388.016 108 437 155.897 437 215V245C412.333 221 383 208.833 349 208.5C315 208.167 284.667 217.667 258 237L203 245Z" fill="#1C3351"/>
+  <path d="M224 318C239.333 337.333 271.333 352 320 352C368.667 352 400.667 337.333 416 318C412.667 355.333 392.667 382.333 356 399C319.333 415.667 282.667 415.667 246 399C226 389 212 362 204 318H224Z" fill="#1C3351" fill-opacity="0.08"/>
+  <circle cx="280" cy="252" r="10" fill="#132238"/>
+  <circle cx="360" cy="252" r="10" fill="#132238"/>
+  <path d="M286 304C295.333 315.333 306.667 321 320 321C333.333 321 344.667 315.333 354 304" stroke="#132238" stroke-width="10" stroke-linecap="round"/>
+  <path d="M287 327C295.667 334.333 306.667 338 320 338C333.333 338 344.333 334.333 353 327" stroke="#7C4C3A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M272 420H368L396 560H244L272 420Z" fill="#3E83E0"/>
+  <path d="M288 420L320 460L352 420" stroke="#EAF4FF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="320" y="606" fill="#144B9A" font-family="Outfit, Arial, sans-serif" font-size="36" font-weight="700" text-anchor="middle">Guillermo</text>
+</svg>

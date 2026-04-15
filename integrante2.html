@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sebastian Sosa | Integrante 2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="profile" data-profile-name="Sebastian Sosa">
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">P</span>
+          <span class="brand-copy">
+            <strong>Sector 7G</strong>
+            <small>Proyecto grupal frontend</small>
+          </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          Menú
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Principal">
+          <a href="index.html">Inicio</a>
+          <a href="integrante1.html">Florencia</a>
+          <a class="is-active" href="integrante2.html">Sebastian</a>
+          <a href="integrante3.html">Guillermo</a>
+          <a href="bitacora.html">Bitácora</a>
+        </nav>
+      </header>
+
+      <main class="profile-layout">
+        <section class="profile-hero">
+          <img
+            class="profile-photo"
+            src="img/integrante2.png"
+            alt="Placeholder ilustrado de Sebastian Sosa"
+          />
+
+          <div class="profile-copy">
+            <p class="eyebrow">Integrante 2</p>
+            <h1>Sebastian Sosa</h1>
+            <p class="profile-summary">
+              Disfruto convertir ideas en interfaces fluidas, ordenadas y fáciles de mantener en
+              distintos tamaños de pantalla.
+            </p>
+
+            <div class="meta-grid">
+              <div class="meta-card">
+                <span>Edad</span>
+                <strong>24 años</strong>
+              </div>
+              <div class="meta-card">
+                <span>Ubicación</span>
+                <strong>Córdoba, Argentina</strong>
+              </div>
+            </div>
+
+            <button class="primary-button profile-toggle" type="button" data-profile-toggle>
+              Activar modo destacado
+            </button>
+          </div>
+        </section>
+
+        <section class="profile-content">
+          <article class="info-panel">
+            <h2>Habilidades</h2>
+            <ul class="chip-list">
+              <li>JavaScript</li>
+              <li>Maquetado responsive</li>
+              <li>Git y organización</li>
+              <li>Componentes reutilizables</li>
+            </ul>
+          </article>
+
+          <article class="info-panel">
+            <h2>Películas favoritas</h2>
+            <ol class="rank-list">
+              <li>Whiplash</li>
+              <li>Blade Runner 2049</li>
+              <li>El viaje de Chihiro</li>
+            </ol>
+          </article>
+
+          <article class="info-panel">
+            <h2>Discos favoritos</h2>
+            <ol class="rank-list">
+              <li>Random Access Memories - Daft Punk</li>
+              <li>The New Abnormal - The Strokes</li>
+              <li>AM - Arctic Monkeys</li>
+            </ol>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
