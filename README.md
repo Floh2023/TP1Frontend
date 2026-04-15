@@ -38,6 +38,7 @@ Sitio web grupal desarrollado con HTML, CSS y JavaScript. Incluye una portada co
 - Menú responsive para pantallas pequeñas.
 - Portada con cambio dinámico de enfoque del equipo.
 - Páginas individuales con modo destacado para resaltar visualmente el perfil.
-
-## Uso de IA
-Se utilizó IA como asistencia para generar la estructura inicial del proyecto, redactar contenido base y organizar la separación entre HTML, CSS, JavaScript y documentación.
+## Generacion de imagenes
+Se utilizo el siguiente prompt en ChatGPT:
+Three cyberpunk gamer avatars: a rabbit, a bear, and a wolf, anthropomorphic, wearing gaming headsets, neon lighting, dark background, futuristic armor, glowing eyes, ultra detailed, 4k, centered composition, consistent style.
+Se utiliza inglés porque mejora la interpretación, precisión y calidad de las imágenes generadas por modelos de IA.
